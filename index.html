@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Al Rafi — CSE Student &amp; Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Abdullah Al-Rafi, Computer Science & Engineering student at Daffodil International University (DIU), exploring AI, Machine Learning, and Software Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            Daffodil International University
+          </div>
+          <h1 class="hero-title uncover-text"><span class="hero-name-gradient">Abdullah Al Rafi</span></h1>
+          <p class="hero-subtitle uncover-text uncover-delay-1">
+            Computer Science &amp; Engineering Student | Aspiring Software Developer
+          </p>
+          <p class="hero-intro">
+            Hi, I&rsquo;m Abdullah Al-Rafi, a Computer Science and Engineering student passionate about programming,
+            software development, and emerging technologies. I enjoy solving problems, learning new skills, and
+            building innovative solutions. Currently, I&rsquo;m exploring Artificial Intelligence and Machine Learning
+            while continuously improving my technical expertise.
+          </p>
+          <blockquote class="hero-quote">
+            &ldquo;Turning ideas into solutions through code and creativity.&rdquo;
+          </blockquote>
+
+          <!-- Action Buttons -->
+          <div class="hero-links">
+            <a href="#projects" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              Explore Projects
+            </a>
+            <a href="#resume" class="btn btn-outline" id="resumeBtn" title="Link your Resume PDF here">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+            <a href="https://www.linkedin.com/in/abdullah-al-rafi04" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://www.github.com/abdullah-AlRafi" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Seamless Portrait -->
+        <div class="hero-portrait">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <img src="profile.png" alt="Abdullah Al Rafi" class="portrait-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Tech Marquee -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>C</span><span>&bull;</span>
+        <span>C++</span><span>&bull;</span>
+        <span>Java</span><span>&bull;</span>
+        <span>Python</span><span>&bull;</span>
+        <span>HTML &amp; CSS</span><span>&bull;</span>
+        <span>React.js</span><span>&bull;</span>
+        <span>Vite</span><span>&bull;</span>
+        <span>Node.js</span><span>&bull;</span>
+        <span>Express.js</span><span>&bull;</span>
+        <span>Supabase</span><span>&bull;</span>
+        <span>MySQL</span><span>&bull;</span>
+        <span>Machine Learning</span><span>&bull;</span>
+        <span>Artificial Intelligence</span><span>&bull;</span>
+        <span>C</span><span>&bull;</span>
+        <span>C++</span><span>&bull;</span>
+        <span>Java</span><span>&bull;</span>
+        <span>Python</span><span>&bull;</span>
+        <span>HTML &amp; CSS</span><span>&bull;</span>
+        <span>React.js</span><span>&bull;</span>
+        <span>Vite</span><span>&bull;</span>
+        <span>Node.js</span><span>&bull;</span>
+        <span>Express.js</span><span>&bull;</span>
+        <span>Supabase</span><span>&bull;</span>
+        <span>MySQL</span><span>&bull;</span>
+        <span>Machine Learning</span><span>&bull;</span>
+        <span>Artificial Intelligence</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Introduction</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+          <p>
+            I&rsquo;m <strong>Abdullah Al-Rafi</strong>, a Computer Science and Engineering student at
+            <strong>Daffodil International University</strong>. I am passionate about technology, programming, and
+            software development, with a strong desire to explore innovative solutions to real-world problems.
+          </p>
+          <p>
+            I have experience working with programming languages such as <strong>C, C++, Java, and Python</strong>,
+            along with web technologies like <strong>HTML and CSS</strong>. Throughout my academic journey, I have
+            collaborated on several projects, including <strong>Hospital Management System</strong>,
+            <strong>Hotel Management System</strong>, and an <strong>Online Marketplace</strong>. I have also
+            contributed to developing and publishing an application called <strong>voiceCraftee</strong>.
+          </p>
+          <p>
+            I am a quick learner with strong problem-solving, teamwork, and communication skills. My academic dedication
+            has also been recognized through multiple scholarships for academic excellence.
+          </p>
+          <p>
+            Currently, I am expanding my knowledge of <strong>Artificial Intelligence and Machine Learning</strong>. My
+            ultimate goal is to become a skilled professional in the IT industry and contribute to building meaningful
+            technology solutions.
+          </p>
+          <div class="about-quote">
+            &ldquo;Turning ideas into solutions through code and creativity.&rdquo;
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Currently Studying &bull; 7th Semester</span>
+                <span class="timeline-badge accent">Undergraduate</span>
+              </div>
+              <h3>Bachelor of Science (BSc) in Computer Science &amp; Engineering (CSE)</h3>
+              <p class="timeline-org">Daffodil International University</p>
+              <p class="timeline-desc">
+                Academic Focus: Programming, Software Development, Computer Networks, and Machine Learning.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Passing Year: 2022</span>
+                <span class="timeline-badge accent">GPA: 5.00</span>
+              </div>
+              <h3>Higher Secondary Certificate (HSC) &mdash; Science</h3>
+              <p class="timeline-org">Dhaka College</p>
+              <p class="timeline-desc">
+                Completed Higher Secondary education in the Science group with a GPA of 5.00.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Passing Year: 2020</span>
+                <span class="timeline-badge accent">GPA: 5.00</span>
+              </div>
+              <h3>Secondary School Certificate (SSC) &mdash; Science</h3>
+              <p class="timeline-org">Dhukuria Bera High School</p>
+              <p class="timeline-desc">
+                Completed Secondary School education in the Science group with a GPA of 5.00.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2>Skills</h2>
+          <p class="section-desc">
+            Programming languages, web technologies, technical interests, and tools I work with.
+          </p>
+        </div>
+
+        <div class="skills-grid skills-grid-4">
+          <!-- 1. Programming Languages -->
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>C</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </div>
+
+          <!-- 2. Web Development -->
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </div>
+
+          <!-- 3. Technical Interests -->
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path>
+                </svg>
+              </span>
+              <h3>Technical Interests</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Machine Learning</li>
+              <li>Artificial Intelligence</li>
+              <li>Software Development</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+
+          <!-- 4. Tools & Technologies -->
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                </svg>
+              </span>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Git &amp; GitHub</li>
+              <li>VS Code</li>
+              <li>MySQL</li>
+              <li>Cisco Packet Tracer</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Practical Work</span>
+          <h2>Projects</h2>
+          <p class="section-desc">
+            Collaborative academic applications, full-stack web platforms, and a published Google Play Store app.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 4: Highlighted Published App -->
+          <article class="project-card project-featured">
+            <div class="project-top">
+              <span class="project-status completed">Published on Google Play</span>
+              <span class="project-index">04</span>
+            </div>
+            <h3>voiceCraftee &ndash; Text-to-Expressive-Voice Application</h3>
+            <p>
+              A collaborative mobile application developed to transform written text into emotionally expressive speech,
+              making text-to-speech experiences more engaging and accessible. Successfully published on the Google Play Store.
+            </p>
+            <div class="project-details">
+              <div>
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Text-to-speech conversion with emotionally expressive voice generation</li>
+                  <li>User-friendly mobile interface &amp; accessible text-to-voice experience</li>
+                  <li>Voice output generation from written content</li>
+                </ul>
+              </div>
+              <div>
+                <h4>My Contributions</h4>
+                <ul>
+                  <li>Collaborated on application planning, development, and feature implementation</li>
+                  <li>Participated in testing, UX improvements, and publishing to Google Play</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Vite</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>Supabase</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </article>
+
+          <!-- Project 5: Shadow Life -->
+          <article class="project-card project-featured">
+            <div class="project-top">
+              <span class="project-status completed">Full-Stack E-Commerce</span>
+              <span class="project-index">05</span>
+            </div>
+            <h3>Shadow Life &ndash; E-commerce Website</h3>
+            <p>
+              An online fashion marketplace for men&rsquo;s, women&rsquo;s, and children&rsquo;s clothing featuring a
+              responsive storefront and a full administrative dashboard for products, categories, inventory, and orders.
+            </p>
+            <div class="project-details">
+              <div>
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Responsive storefront with category filtering, search, and shopping cart</li>
+                  <li>Admin dashboard for product, size, image, and category management</li>
+                  <li>Order tracking, inventory/stock management &amp; Supabase integration</li>
+                </ul>
+              </div>
+              <div>
+                <h4>My Contributions</h4>
+                <ul>
+                  <li>Built frontend with React &amp; Vite and backend APIs with Node.js &amp; Express.js</li>
+                  <li>Integrated Supabase database, image uploads, cart, and order management</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>Vite</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>Supabase</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </article>
+
+          <!-- Project 1: Hospital Management System -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-status completed">Completed</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3>Hospital Management System</h3>
+            <p>
+              Centralized application designed to simplify and organize hospital operations, improving management of
+              patient information, doctor details, appointments, and hospital records.
+            </p>
+            <div class="project-details">
+              <div>
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Patient, doctor, and staff record management</li>
+                  <li>Appointment scheduling &amp; organized hospital record storage</li>
+                </ul>
+              </div>
+              <div>
+                <h4>My Contributions</h4>
+                <ul>
+                  <li>Planned, designed, and implemented core functionalities with the team</li>
+                  <li>Participated in problem-solving, testing, and debugging</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span>C</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Hotel Management System -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-status completed">Completed</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3>Hotel Management System</h3>
+            <p>
+              Application designed to streamline hotel administration by organizing room details, customer records,
+              reservations, and check-in/check-out activities while reducing manual effort.
+            </p>
+            <div class="project-details">
+              <div>
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Room information, reservation, and booking management</li>
+                  <li>Customer registration &amp; check-in / check-out record tracking</li>
+                </ul>
+              </div>
+              <div>
+                <h4>My Contributions</h4>
+                <ul>
+                  <li>Participated in system planning and core feature development</li>
+                  <li>Managed project data organization and assisted in testing &amp; debugging</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span>Java</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Online Marketplace -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-status completed">Completed</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3>Online Marketplace</h3>
+            <p>
+              Web-based platform built to offer a convenient online shopping experience where users can explore products,
+              browse categories, search items, and manage a shopping cart.
+            </p>
+            <div class="project-details">
+              <div>
+                <h4>Key Features</h4>
+                <ul>
+                  <li>Product listing, categorization, search, and shopping cart</li>
+                  <li>Clean, user-friendly shopping interface</li>
+                </ul>
+              </div>
+              <div>
+                <h4>My Contributions</h4>
+                <ul>
+                  <li>Collaborated on frontend structure, UI design, and site functionality</li>
+                  <li>Tested and refined overall usability</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Recognition Section -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Milestones</span>
+          <h2>Achievements &amp; Recognition</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card highlight">
+            <div class="achievement-metric">Play Store</div>
+            <h3>Published Mobile Application &ndash; voiceCraftee</h3>
+            <p>
+              Collaborated with a development team to build and successfully publish voiceCraftee, a
+              text-to-emotionally-expressive-voice application, on the Google Play Store.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <h3>Academic Excellence Scholarships</h3>
+            <p>
+              Received multiple scholarships in recognition of academic excellence and outstanding academic performance
+              throughout my educational journey.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Academic Project Development</h3>
+            <p>
+              Successfully collaborated on multiple university projects, gaining practical experience in programming,
+              software development, database management, and teamwork.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path>
+                <path d="M5 3v4"></path>
+                <path d="M3 5h4"></path>
+              </svg>
+            </div>
+            <h3>Continuous Learning &amp; Technical Growth</h3>
+            <p>
+              Continuously expanding technical knowledge through programming practice, software development projects, and
+              exploration of Artificial Intelligence and Machine Learning.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-info">
+            <span class="section-tag">Get in Touch</span>
+            <h2>Professional Connections</h2>
+            <p>
+              Open to software development internships, collaborative projects, and AI/ML learning opportunities.
+            </p>
+            <div class="contact-buttons">
+              <a href="mailto:rafi242-15-500@diu.edu.bd" class="contact-btn">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span class="contact-btn-text">Send Email</span>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/abdullah-al-rafi04" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </span>
+                <span class="contact-btn-text">Connect on LinkedIn</span>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="https://www.github.com/abdullah-AlRafi" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                  </svg>
+                </span>
+                <span class="contact-btn-text">Explore GitHub</span>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="#resume" class="contact-btn" id="resumeContactLink">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="12" y1="18" x2="12" y2="12"></line>
+                    <polyline points="9 15 12 18 15 15"></polyline>
+                  </svg>
+                </span>
+                <span class="contact-btn-text">Download Resume</span>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Abdullah Al Rafi. All rights reserved.</p>
+      <p class="footer-note">BSc in CSE &bull; Daffodil International University</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
